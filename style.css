@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container avec effet glass */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 380px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Input + bouton */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Bouton stylé */
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff7eb3, #ff758c);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Animation bouton */
+button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 118, 136, 0.5);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Liste */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background: rgba(255,255,255,0.2);
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+/* Hover effet */
+li:hover {
+    transform: scale(1.02);
+}
+
+/* Tâche terminée */
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Bouton supprimer */
+.delete-btn {
+    background: #ff4d4d;
+    border-radius: 6px;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #ff1a1a;
+}
